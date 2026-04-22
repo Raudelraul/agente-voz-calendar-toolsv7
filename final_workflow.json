@@ -1,0 +1,5 @@
+{
+    "nodes": [
+          {
+                  "parameters": {
+                            "jsCode": "const body = $input.first().json.body || $input.first().json;\nconst toolCall = body?.message?.toolCall || {};\n"
