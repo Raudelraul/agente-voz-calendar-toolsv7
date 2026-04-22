@@ -1,0 +1,8 @@
+{
+    "nodes": [
+          {
+                  "parameters": {
+                            "jsCode": "const body = $input.first().json.body || $input.first().json;\nconst toolCall = body?.message?.toolCall || {};\n// -------- PARSEO TOOL --------\nlet args = toolCall.arguments || {};\nif (typeof args === 'string') {\n  try {\n    args = JSON.parse(args);\n  } catch (e){
+    "nodes": [
+          {
+                  "parameters": {                            "jsCode": "const body = $input.first().json.body || $input.first().json;\nconst toolCall = body?.message?.toolCall || {};\n"
